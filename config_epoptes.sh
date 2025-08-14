@@ -75,15 +75,8 @@ O script de configuração foi criado em:
 ${FILE}
 
 Para aplicá-lo, execute o seguinte comando no terminal:
-sudo "${FILE}"
+sudo ${FILE}
 
 =======================================================
 
 EOF
-
-read -r -p "Quer executar o script agora? (s/N)" resposta
-if [[ "$resposta" =~ ^[sS]$ ]];then
-    sudo "${FILE}"
-else
-    echo "Ok, você pode executar o script mais tarde com: sudo ${FILE}"
-fi
