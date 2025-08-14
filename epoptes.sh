@@ -9,20 +9,20 @@ readonly IP_SERVER="192.168.3.200"
 #=======================================================================
 readonly ARQUIVO_CONFIG="/etc/default/epoptes-client"
 
-echo "Configurando o cliente Epoptes para conectar em \${IP_SERVER}..."
+echo "Configurando o cliente Epoptes para conectar em ${IP_SERVER}..."
 
 # O comando cat usará a variável ARQUIVO_CONFIG definida AQUI.
 #=======================================================================
 #===== Esse bloco é o que será escrito no arquivo de configuração ======
 #=======================================================================
-cat > "\${ARQUIVO_CONFIG}" << EOF
+cat > "${ARQUIVO_CONFIG}" << EOF
 # The server where epoptes-client will be connecting to.
 # If unset, thin client user sessions running on the server will try to connect
 # to "localhost", while thin client root sessions and fat or standalone clients
 # will try to connect to "server".
 # LTSP automatically puts "server" in /etc/hosts for thin and fat clients,
 # but you'd need to put "server" in DNS manually for standalone clients.
-SERVER="\${IP_SERVER}"
+SERVER="${IP_SERVER}"
 
 # The port where the server will be listening on, and where the client will try
 # to connect to. For security reasons it defaults to a system port, 789.
@@ -34,7 +34,7 @@ EOF
 #=======================================================================
 
 echo
-echo "Arquivo de configuração \${ARQUIVO_CONFIG} atualizado com sucesso... ✅"
+echo "Arquivo de configuração ${ARQUIVO_CONFIG} atualizado com sucesso... ✅"
 echo "Reiniciando serviço do epoptes-client! Aguarde... "
 
 # Verifica se o serviço existe antes de tentar reiniciar
