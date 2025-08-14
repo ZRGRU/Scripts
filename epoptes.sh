@@ -9,7 +9,7 @@ readonly IP_SERVER="192.168.3.200"
 #=======================================================================
 readonly ARQUIVO_CONFIG="/etc/default/epoptes-client"
 
-echo "Configurando o cliente Epoptes para conectar em ${IP_SERVER}..."
+echo "Configurando o cliente Epoptes para conectar em \${IP_SERVER}..."
 
 # O comando cat usará a variável ARQUIVO_CONFIG definida AQUI.
 #=======================================================================
